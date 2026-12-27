@@ -1,0 +1,12 @@
+{
+    "runtime.version": "LuaJIT",
+    "diagnostics.globals": [
+        "vim"
+    ],
+    "workspace.checkThirdParty": false,
+    "completion.callSnippet": "Replace",
+    "workspace.library": [
+        "/home/trntruat/.config/nvim",
+        "/usr/share/nvim/runtime"
+    ]
+}
